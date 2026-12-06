@@ -1,0 +1,227 @@
+{
+  "seed": 26226,
+  "capacity": 76,
+  "unit": "100 г",
+  "required": [
+    0,
+    3
+  ],
+  "items": [
+    {
+      "name": "Аптечка · лёгкий",
+      "group": 0,
+      "weight": 6,
+      "value": 28
+    },
+    {
+      "name": "Аптечка · походный",
+      "group": 0,
+      "weight": 8,
+      "value": 28
+    },
+    {
+      "name": "Аптечка · усиленный",
+      "group": 0,
+      "weight": 9,
+      "value": 31
+    },
+    {
+      "name": "Навигатор · лёгкий",
+      "group": 1,
+      "weight": 6,
+      "value": 13
+    },
+    {
+      "name": "Навигатор · походный",
+      "group": 1,
+      "weight": 8,
+      "value": 27
+    },
+    {
+      "name": "Навигатор · усиленный",
+      "group": 1,
+      "weight": 12,
+      "value": 31
+    },
+    {
+      "name": "Фонарь · лёгкий",
+      "group": 2,
+      "weight": 5,
+      "value": 17
+    },
+    {
+      "name": "Фонарь · походный",
+      "group": 2,
+      "weight": 7,
+      "value": 29
+    },
+    {
+      "name": "Фонарь · усиленный",
+      "group": 2,
+      "weight": 10,
+      "value": 24
+    },
+    {
+      "name": "Горелка · лёгкий",
+      "group": 3,
+      "weight": 5,
+      "value": 13
+    },
+    {
+      "name": "Горелка · походный",
+      "group": 3,
+      "weight": 5,
+      "value": 17
+    },
+    {
+      "name": "Горелка · усиленный",
+      "group": 3,
+      "weight": 12,
+      "value": 40
+    },
+    {
+      "name": "Тент · лёгкий",
+      "group": 4,
+      "weight": 2,
+      "value": 6
+    },
+    {
+      "name": "Тент · походный",
+      "group": 4,
+      "weight": 10,
+      "value": 26
+    },
+    {
+      "name": "Тент · усиленный",
+      "group": 4,
+      "weight": 10,
+      "value": 29
+    },
+    {
+      "name": "Фильтр · лёгкий",
+      "group": 5,
+      "weight": 2,
+      "value": 6
+    },
+    {
+      "name": "Фильтр · походный",
+      "group": 5,
+      "weight": 7,
+      "value": 24
+    },
+    {
+      "name": "Фильтр · усиленный",
+      "group": 5,
+      "weight": 10,
+      "value": 31
+    },
+    {
+      "name": "Котелок · лёгкий",
+      "group": 6,
+      "weight": 2,
+      "value": 18
+    },
+    {
+      "name": "Котелок · походный",
+      "group": 6,
+      "weight": 5,
+      "value": 15
+    },
+    {
+      "name": "Котелок · усиленный",
+      "group": 6,
+      "weight": 11,
+      "value": 29
+    },
+    {
+      "name": "Коврик · лёгкий",
+      "group": 7,
+      "weight": 5,
+      "value": 20
+    },
+    {
+      "name": "Коврик · походный",
+      "group": 7,
+      "weight": 7,
+      "value": 24
+    },
+    {
+      "name": "Коврик · усиленный",
+      "group": 7,
+      "weight": 14,
+      "value": 36
+    },
+    {
+      "name": "Термос · лёгкий",
+      "group": 8,
+      "weight": 7,
+      "value": 30
+    },
+    {
+      "name": "Термос · походный",
+      "group": 8,
+      "weight": 10,
+      "value": 24
+    },
+    {
+      "name": "Термос · усиленный",
+      "group": 8,
+      "weight": 9,
+      "value": 21
+    },
+    {
+      "name": "Радиостанция · лёгкий",
+      "group": 9,
+      "weight": 7,
+      "value": 26
+    },
+    {
+      "name": "Радиостанция · походный",
+      "group": 9,
+      "weight": 8,
+      "value": 23
+    },
+    {
+      "name": "Радиостанция · усиленный",
+      "group": 9,
+      "weight": 15,
+      "value": 34
+    },
+    {
+      "name": "Пауэрбанк · лёгкий",
+      "group": 10,
+      "weight": 8,
+      "value": 29
+    },
+    {
+      "name": "Пауэрбанк · походный",
+      "group": 10,
+      "weight": 11,
+      "value": 28
+    },
+    {
+      "name": "Пауэрбанк · усиленный",
+      "group": 10,
+      "weight": 10,
+      "value": 27
+    },
+    {
+      "name": "Спальник · лёгкий",
+      "group": 11,
+      "weight": 7,
+      "value": 27
+    },
+    {
+      "name": "Спальник · походный",
+      "group": 11,
+      "weight": 11,
+      "value": 30
+    },
+    {
+      "name": "Спальник · усиленный",
+      "group": 11,
+      "weight": 11,
+      "value": 23
+    }
+  ]
+}

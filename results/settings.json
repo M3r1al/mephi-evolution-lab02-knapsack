@@ -1,0 +1,25 @@
+{
+  "title": "Экспедиционный рюкзак",
+  "first_seed": 2601,
+  "runs": 20,
+  "minimize": false,
+  "methods": {
+    "repair_bit": "Ремонт и биты",
+    "penalty_bit": "Штраф и биты",
+    "repair_group": "Ремонт и замена в группе",
+    "random": "Случайная допустимая укладка"
+  },
+  "population": 48,
+  "generations": 50,
+  "tournament": 3,
+  "crossover": 0.9,
+  "bit_probability": 0.027777777777777776,
+  "group_mutation": 0.8,
+  "initial_bit_probability": 0.23,
+  "selected_methods": [
+    "repair_bit",
+    "penalty_bit",
+    "repair_group",
+    "random"
+  ]
+}
